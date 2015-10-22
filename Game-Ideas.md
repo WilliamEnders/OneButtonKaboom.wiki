@@ -6,4 +6,6 @@ Welcome to the OneButtonKaboom wiki!
 
 2. Diffuse Argument: You're in an argument with someone who is reaching the edge. Any misstep will send them over the edge. Make sure not to _push their buttons_ HAHAHAHAHAHAHHA. They'll ask you some loaded questions and you'll have a short amount of time to pick the correct answer. 
 
-3.
+3.Death is imminent unless you can find the button to destroy the astroid. You have 10 seconds to find the button in the room and save the world. But be warned, it's not as easy as it seems; each level will incorporate different elements to the button. Fakes, size changes, changing positions, etc and etc. 
+
+4. 
